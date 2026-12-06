@@ -1,4 +1,4 @@
-#Northstar — Responsive Admin Dashboard
+#Velora — Responsive Admin Dashboard
 A polished, responsive admin dashboard built with semantic HTML, modern CSS, and vanilla JavaScript.
 
 #Preview
@@ -21,35 +21,3 @@ CSS Grid: app shell, KPI cards, chart/content columns, responsive sections
 Advanced Grid: repeat(), minmax(), fractional sizing
 Responsive design: desktop, tablet, and mobile breakpoints
 Motion: transitions, transforms, @keyframes, and prefers-reduced-motion
-
-
-#Project structure
-responsive-admin-dashboard/
-├── index.html
-├── styles.css
-├── script.js
-└── README.md
-Run locally
-Download or clone this repository.
-Open index.html in Chrome, Edge, Firefox, or Safari.
-Resize the browser to inspect desktop, tablet, and mobile layouts.
-GitHub submission
-Create a new public GitHub repository (for example, responsive-admin-dashboard), then run:
-
-git init
-git add .
-git commit -m "Build responsive admin dashboard"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/responsive-admin-dashboard.git
-git push -u origin main
-
-Replace YOUR-USERNAME with your GitHub username. Your repository URL will be:
-
-https://github.com/YOUR-USERNAME/responsive-admin-dashboard
-
-Screenshot checklist for submission
-Capture these from your browser after opening index.html:
-
-Desktop: viewport around 1440 × 900
-Mobile: viewport around 390 × 844 (use browser responsive/device mode)
-Hover/animation: capture a KPI card while hovered, a navigation item while hovered, and the entrance/chart animations. A short screen recording is ideal for showing the transitions and mobile menu.
